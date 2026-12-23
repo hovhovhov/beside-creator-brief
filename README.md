@@ -4,5 +4,5 @@ Static page built from the Claude design "Beside creator brief". Pushing to `mai
 
 Two briefs, split by how the creator uses Beside (not by type of creator):
 
-- `/` opens "Beside does it for you" (answers, books, follows up)
-- `/#chatgpt` opens "Beside in ChatGPT" (calls and texts inside ChatGPT). `/#ai` still opens it, for links shared before the rename.
+- `/` opens "Beside works for you" (answers, books, follows up)
+- `/#chatgpt` opens "Beside + ChatGPT" (calls and texts inside ChatGPT). `/#ai` still opens it, for links shared before the rename.
